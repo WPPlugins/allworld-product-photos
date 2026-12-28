@@ -30,6 +30,7 @@ class SocialShot_AI_Settings {
 		'backdrop'            => 'white',
 		'aspect_ratio'        => '1:1',
 		'include_human_model' => false,
+		'brand_logo'          => false,
 		'set_main_image'      => false,
 	);
 
@@ -255,6 +256,7 @@ class SocialShot_AI_Settings {
 			$clean['aspect_ratio'] = $ratio;
 		}
 		$clean['include_human_model'] = ! empty( $value['include_human_model'] );
+		$clean['brand_logo']          = ! empty( $value['brand_logo'] );
 		$clean['set_main_image']      = ! empty( $value['set_main_image'] );
 
 		return $clean;
@@ -348,6 +350,7 @@ class SocialShot_AI_Settings {
 						<th scope="row"><?php esc_html_e( 'Options', 'allworld-product-photos' ); ?></th>
 						<td>
 							<label><input type="checkbox" name="<?php echo esc_attr( self::SETTINGS_OPTION ); ?>[include_human_model]" value="1" <?php checked( $settings['include_human_model'] ); ?> /> <?php esc_html_e( 'Show the product on a human model (apparel)', 'allworld-product-photos' ); ?></label><br />
+							<label><input type="checkbox" name="<?php echo esc_attr( self::SETTINGS_OPTION ); ?>[brand_logo]" value="1" <?php checked( $settings['brand_logo'] ); ?> /> <?php esc_html_e( 'Add my brand logo to generated photos (uses the logo saved in your SocialShot brand profile; off by default)', 'allworld-product-photos' ); ?></label><br />
 							<label><input type="checkbox" name="<?php echo esc_attr( self::SETTINGS_OPTION ); ?>[set_main_image]" value="1" <?php checked( $settings['set_main_image'] ); ?> /> <?php esc_html_e( 'Replace the main product image with the first generated photo (off by default; generated photos are always added to the gallery)', 'allworld-product-photos' ); ?></label>
 						</td>
 					</tr>

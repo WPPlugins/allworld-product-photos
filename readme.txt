@@ -4,7 +4,7 @@ Tags: product photos, ai, product images, woocommerce, photography
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,10 +29,10 @@ It sends data only when a store manager clicks "Test connection", runs the bulk 
 
 * **Test connection**: your SocialShot API key, to fetch your shop name, plan, credit balance, today's API credit usage and the available quality tiers.
 * **Before a bulk run**: your API key, to read your credit balance and remaining daily API limit so the plugin can warn you before you start.
-* **Generating photos**, for each selected product: your API key, the public URL of the product's main image, the name of the product's first category, and the options you chose (quality tier, backdrop, aspect ratio, whether to show a human model). SocialShot downloads the image from that URL to generate the new photos.
+* **Generating photos**, for each selected product: your API key, the public URL of the product's main image, the name of the product's first category, and the options you chose (quality tier, backdrop, aspect ratio, whether to show a human model, whether to add your brand logo). SocialShot downloads the image from that URL to generate the new photos.
 * **Checking job status**: your API key and the job ID. The finished images are then downloaded from SocialShot's storage into your Media Library.
 
-Every request also identifies the plugin and its version (for example `woocommerce/1.0.1`). No customer, order or personal data from your store is sent.
+Every request also identifies the plugin and its version (for example `woocommerce/1.0.2`). No customer, order or personal data from your store is sent.
 
 * Terms of Service: https://socialshot.ai/legal/terms
 * Privacy Policy: https://socialshot.ai/legal/privacy
@@ -67,6 +67,10 @@ Yes, you need a SocialShot account. The plugin is free, but each generated photo
 
 No. Generated photos are added to the product gallery. You can opt in to replacing the main image in the settings; the previous main image then moves into the gallery.
 
+= Does it put a logo on my photos? =
+
+Not unless you ask for it. Turn on "Add my brand logo" in the settings to add the logo saved in your SocialShot brand profile. It is off by default.
+
 = How long does it take? =
 
 Usually a few minutes per product. Products are sent about 15 seconds apart to stay within the API rate limit, so large selections take longer. Refresh the product edit screen to see the status.
@@ -94,6 +98,9 @@ A full uninstall removes the API key, settings, job status and pending backgroun
 3. The settings page with the API key and default options.
 
 == Changelog ==
+
+= 1.0.2 =
+* New setting to add your own brand logo to generated photos. It is off by default; earlier versions added a saved logo automatically.
 
 = 1.0.1 =
 * AllWorld Product Photos branding and a safe upgrade path from the private SocialShot AI plugin.

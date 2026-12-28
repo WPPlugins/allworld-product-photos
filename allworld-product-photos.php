@@ -3,7 +3,7 @@
  * Plugin Name:          AllWorld Product Photos for WooCommerce
  * Plugin URI:           https://socialshot.ai/developers
  * Description:          Generate studio product photos for your WooCommerce catalogue with the SocialShot AI service and add them to your product galleries.
- * Version:              1.0.1
+ * Version:              1.0.2
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -50,7 +50,7 @@ if (
 }
 unset( $allworld_legacy_network_plugins, $allworld_legacy_plugin );
 
-define( 'SOCIALSHOT_AI_VERSION', '1.0.1' );
+define( 'SOCIALSHOT_AI_VERSION', '1.0.2' );
 define( 'SOCIALSHOT_AI_FILE', __FILE__ );
 define( 'SOCIALSHOT_AI_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SOCIALSHOT_AI_URL', plugin_dir_url( __FILE__ ) );

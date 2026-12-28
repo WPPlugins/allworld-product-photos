@@ -335,6 +335,8 @@ class SocialShot_AI_Jobs {
 			'aspect_ratio'        => $options['aspect_ratio'],
 			'tier'                => $options['tier'],
 			'include_human_model' => (bool) $options['include_human_model'],
+			// Always sent: the API adds the saved brand logo when this is left out.
+			'logo_enabled'        => (bool) $options['brand_logo'],
 		);
 		$default_cat = (int) get_option( 'default_product_cat' );
 		foreach ( (array) get_the_terms( $product->get_id(), 'product_cat' ) as $term ) {
